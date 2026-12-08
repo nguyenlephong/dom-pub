@@ -17,6 +17,8 @@ const generatedPhotos = [
   ['icdn/blogs/navigating-office-politics/prealignment-before-review.webp', 1440, 960],
   ['icdn/blogs/overcoming-analysis-paralysis/one-small-maker-test.webp', 1440, 960],
   ['icdn/blogs/overcoming-analysis-paralysis/research-circle-next-step.webp', 1600, 900],
+  ['icdn/blogs/tdd-bdd-ddd-driven-development/event-storming-wall.webp', 1440, 960],
+  ['icdn/blogs/tdd-bdd-ddd-driven-development/example-mapping-cards.webp', 1600, 900],
   ['icdn/blogs/when-silence-in-a-team-becomes-a-signal/hesitation-before-speaking.webp', 1600, 900],
   ['icdn/notes/duong-tang-giu-vision-va-trao-quyen/direction-and-delegated-routes.webp', 1600, 900],
   ['icdn/notes/tao-niem-tin-khong-phai-tao-ao-giac/evidence-and-open-risk.webp', 1600, 900],
